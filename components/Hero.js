@@ -9,7 +9,7 @@ export default function Hero() {
       
       <div className="absolute inset-0">
         <Image
-          src="/HERO.webp" 
+          src="/Hero.webp" 
           alt="Zaitoon Olive Oil"
           fill
           className="object-cover"
